@@ -1,7 +1,5 @@
 # Code style
 
-The intention of this page is to keep a style-guide for Ark developers to use as reference.
-
 * All Python scripts **must** follow PEP 8, see [here](https://peps.python.org/pep-0008/).
 * Use the Black python code formatter
   - Github, [here](https://github.com/psf/black)
@@ -9,6 +7,7 @@ The intention of this page is to keep a style-guide for Ark developers to use as
   - Editor integration, [here](https://black.readthedocs.io/en/stable/integrations/editors.html)
 * Python code intents should be 4 spaces (not tabs, not 2 or any other amount of spaces).
 * **do not** use emojis in the logger output
+* avoid emojis in readme, main exception is the `ark_framework` readme
 * LCM file style below.
 
 # LCM Style Guide
@@ -25,6 +24,17 @@ struct MSGNAME {
   _arktypes_OTHERSSUBPKGNAME.OTHERSUBPKGMSGTYPE other_msg;
 }
 ```
+
+# Branding
+
+Please always use `Ark` in written text, and `ark` in code and for file/package/link names.
+
+The following **should not** be used
+* `ARK`
+* `ARk`
+* `aRK`
+* `arK`
+* `aRk`
 
 # Git
 
