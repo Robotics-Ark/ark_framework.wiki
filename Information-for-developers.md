@@ -68,3 +68,6 @@ Follow these steps.
 5. Address all comments/feedback from the reviewer and commit updates. Unless the reviewer specifies, it is the reviewers job to resolve conversations. 
 6. Eventually, we will add unit tests to all repos, if tests report issues, you need to address them also before the reviewer looks at your code.
 7. Once the pull-request is approved by the reviewer, it is the job for the reviewer to merge the changes into the `main` branch.
+
+**Note**, please make sure that when committing, the commit message is understandable and relates to what is being added.
+Commit messages such as "update" is not good.
